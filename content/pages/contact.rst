@@ -93,7 +93,7 @@ Contact BioCAT
 
             Administrative:
 
-            *   Carrie Clark
+            *   Reese Neely
 
 :h3:`Mailing List`
 
@@ -106,36 +106,6 @@ Staff
 ==========
 
 .. row::
-
-    .. -------------------------------------------------------------------------
-    .. column::
-        :width: 4
-
-        .. thumbnail::
-
-            .. image:: {static}/images/staff/clark.jpg
-                :class: img-rounded
-
-            .. caption::
-
-                :h3:`Carrie Clark`
-                Program Coordinator
-
-            .. row::
-
-                .. column::
-                    :width: 6
-
-                    .. button:: Email
-                        :class: primary block
-                        :target: mailto:mclark19@illinoistech.edu
-
-                .. column::
-                    :width: 6
-
-                    .. button:: More
-                        :class: info block
-                        :target: /extra/business_cards/clark.html
 
     .. -------------------------------------------------------------------------
     .. column::
@@ -198,8 +168,6 @@ Staff
                         :class: info block
                         :target: {filename}/pages/staff/hopkins/hopkins.rst
 
-.. row::
-
     .. -------------------------------------------------------------------------
     .. column::
         :width: 4
@@ -229,6 +197,8 @@ Staff
                     .. button:: More
                         :class: info block
                         :target: /extra/business_cards/irving.html
+
+.. row::
 
     .. -------------------------------------------------------------------------
     .. column::
@@ -289,6 +259,36 @@ Staff
                     .. button:: More
                         :class: info block
                         :target: /extra/business_cards/ma.html
+
+    .. -------------------------------------------------------------------------
+    .. column::
+        :width: 4
+
+        .. thumbnail::
+
+            .. image:: {static}/images/staff/neely.jpg
+                :class: img-rounded
+
+            .. caption::
+
+                :h3:`Reese Neely`
+                Program Coordinator
+
+            .. row::
+
+                .. column::
+                    :width: 6
+
+                    .. button:: Email
+                        :class: primary block
+                        :target: mailto:rneely@illinoistech.edu
+
+                .. column::
+                    :width: 6
+
+                    .. button:: More
+                        :class: info block
+                        :target: /extra/business_cards/neely.html
 
 .. row::
 

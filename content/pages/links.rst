@@ -60,6 +60,7 @@ Useful Links
 
         :h3:`Other`
 
+        *   `IXAS X-ray Data for the Elements <https://xraydb.xrayabsorption.org/element/>`_
         *   `CXRO X-ray interactions with matter <https://henke.lbl.gov/optical_constants/>`_
         *   `Mucal X-ray absorption cross section calculator <http://www.csrri.iit.edu/mucal.html>`_
         *   `MX <http://mx.iit.edu/>`_
