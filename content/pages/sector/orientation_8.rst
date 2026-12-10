@@ -65,7 +65,7 @@ Staff for guidance regarding the shipment of items back to your home institution
 If you would like to ship samples, chemicals and/or hardware back to your home
 institution when your run concludes, you will need to package your materials safely,
 and provide a complete list of items inside of the package along with links to the
-relevant MSDS Forms to a member of BioCAT Staff(Mark or Rick). All packages will be
+relevant MSDS Forms to a member of BioCAT Staff (Mark or Rick). All packages will be
 inspected prior to beginning the shipping process.
 
 

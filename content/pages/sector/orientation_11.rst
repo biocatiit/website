@@ -54,7 +54,7 @@ Please take the linked quiz below to complete Part 1 of the sector
 orientation.
 
 Part 2 of the BioCAT Sector Orientation is a tour of LOM, Wet-Lab, Beamline
-Console area, and D-hutch.
+control area, and D-hutch.
 
 
 .. column::

@@ -10,8 +10,8 @@ on this website, please feel free to ask questions.*
 911 and Emergencies
 ===================
 
-In an emergency, you may dial 911 from any Argonne landline telephone, or
-630-252-1911 from a personal cell phone. This will connect you with the
+In an emergency, you may dial **911 from any Argonne landline** telephone, or
+**630-252-1911 from your cell phone**. This will connect you with the
 Argonne Onsite Emergency operator.
 
 If you need assistance out on the experimental floor, tell the operator the
@@ -30,6 +30,11 @@ For example:
 Do not hesitate! If you feel that a potentially dangerous situation exists,
 place the call. It will be answered by the ANL Fire Department which is on-site,
 and will also be monitored by the Argonne Protective Force.
+
+If you dial 911 from your cell phone you will be connected to the county
+emergency services, offsite, and this will delay the response. We recommend
+that you program the 630-252-1911 number into your cell phone so it is easily
+accessible if there is an emergency.
 
 Fires, Tornadoes, and Other
 ===========================

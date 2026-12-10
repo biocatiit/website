@@ -17,6 +17,12 @@ General Rules for Use of the Wet-Lab:
 
 #.  NO FOOD OR DRINK IS ALLOWED INSIDE OF THE WET-LAB!
 
+#.  You may not use any chemicals or samples not included on your ESAF. If
+    you wish to use additional materials, notify a BioCAT staff member who
+    will help you update your ESAF. While BioCAT has a large stock of standard
+    chemicals available in the wet-lab, you are not authorized to use any that
+    are not on the ESAF.
+
 #.  PROPER PPE - You must use the proper PPE(Personal Protective Equipment)
     for the appropriate tasks when conducting your experiment. Cryogenic and
     nitrile gloves, face shield, laser goggles, etc. can be found at BioCAT.
@@ -67,7 +73,9 @@ BioCAT Wet-Lab is supplied with a chemical shower and eyewash station. Please do
 hesitate to use them, if needed.
 
 
-* Please report any injuries to BioCAT Staff. And call 911 from an Argonne Landline Phone if you require immediate medical assistance.
+*   Please report any injuries to BioCAT Staff. And call 911 from an Argonne
+    Landline Phone if you require immediate medical assistance. A phone is
+    available in the wet-lab next to the door closest to the BioCAT offices.
 
 
 .. image:: {static}/images/sector/chemshower.jpg

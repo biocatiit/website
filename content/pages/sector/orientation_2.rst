@@ -39,16 +39,19 @@ Argonne Landline Phones
 =======================
 
 The BioCAT landline extension at the beamline console on the experimental floor
-is 2-1818. Notice that within the Argonne campus, you may use the last 5 digits
-of the number that you wish to call. The cell-phone numbers of BioCAT Staff are
-available at the beamline console landline phone. To dial an external number,
-dial 71, then the area code and number. Floor coordinators may be paged via the
-APS Website or they may be paged by dialing 2-0101 from the beamline phone and
-2-1818 in response to a call-back number.
+is 630-252-1818. Note that within the Argonne campus, you may use the last 5 digits
+of the number that you wish to call, 2-1818. The cell-phone numbers of BioCAT Staff are
+available at the beamline console landline phone. To dial an external number from
+an Argonne landline phone, dial 71, then the area code and number. Floor
+coordinators may be paged via the APS Website or they may be paged by
+dialing 2-0101 from the beamline phone and leaving 2-1818 in for the
+call-back number.
 
-* Dialing 911 from any Argonne Landline phone will connect you with the Argonne Protective Force for immediate medical or security emergency.
-
-* From cell phones, you may dial 1-630-252-1911 to be directly connected in an emergency.
+*   Dialing 911 from any Argonne Landline phone will connect you with the Argonne
+    Protective Force for immediate medical or security emergency.
+*   From cell phones, you may dial 1-630-252-1911 to be directly connected in an emergency.
+*   A landline phone is available in the wet-lab next to the door closest to the
+BioCAT offices.
 
 
 .. column::
