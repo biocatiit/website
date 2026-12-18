@@ -241,7 +241,7 @@ Staff
 
             .. caption::
 
-                :h3:`Dr. Weikang Ma`
+                :h3:`Prof. Weikang Ma`
                 Deputy Director, Fiber/Muscle
 
             .. row::

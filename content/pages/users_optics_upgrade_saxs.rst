@@ -140,7 +140,6 @@ Website: `https://wiki-nsls2.bnl.gov/beamline16ID/index.php?title=Beamline_16ID:
 
 Contacts:
 
-*   Lin Yang: `lyang@bnl.gov <lyang@bnl.gov>`_
 *   James Byrnes: `jbyrnes@bnl.gov <jbyrnes@bnl.gov>`_
 *   Shirish Chodankar: `schodankar@bnl.gov <schodankar@bnl.gov>`_
 
