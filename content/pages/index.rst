@@ -220,6 +220,30 @@ Welcome to BioCAT
 
         .. row::
 
+            .. -------------------------------------------------------------------------
+            .. column::
+                :width: 6
+
+                .. thumbnail::
+
+                    .. image:: {static}/images/staff/neely.jpg
+                        :class: img-rounded
+
+                    .. caption::
+
+                        :h4:`New BioCAT administrator`
+
+                        We are pleased to announce that Reese Neely has joined
+                        the BioCAT team as our new administrator. Reese takes
+                        over for Carrie Clark, who has retired, and brings
+                        a strong background in higher education administration
+                        to the position.
+
+
+                    .. button:: Learn More
+                        :class: primary block
+                        :target: {filename}/news/2026_new_admin.rst
+
 
             .. -------------------------------------------------------------------------
             .. column::
@@ -246,27 +270,7 @@ Welcome to BioCAT
                         :class: primary block
                         :target: {filename}/news/2026_everything_biosaxs12.rst
 
-            .. -------------------------------------------------------------------------
-            .. column::
-                :width: 6
 
-                .. thumbnail::
-
-                    .. image:: {static}/images/facility_thumbnail.jpg
-                        :class: img-rounded
-
-                    .. caption::
-
-                        :h4:`BioCAT wins NIH grant renewal`
-
-                        We are pleased to announce that the P30 grant that funds BioCAT has been renewed
-                        by the NIH and we are looking forward to continuing to serve this community and
-                        generate exciting science.
-
-
-                    .. button:: Learn More
-                        :class: primary block
-                        :target: {filename}/news/2026_p30_announcement.rst
 
         .. row::
 
